@@ -1,0 +1,6 @@
+/target
+*.swz
+*.gguf
+*.q8
+*.log
+.DS_Store

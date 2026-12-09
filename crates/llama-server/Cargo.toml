@@ -1,0 +1,17 @@
+[package]
+name = "sweet-llama-server"
+description = "Drop-in llama-server replacement powered by sweet-engine for Zenz (GPT-2 / Llama) models"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "llama-server"
+path = "src/main.rs"
+
+[dependencies]
+rayon.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sweet-engine-core = { path = "../core" }

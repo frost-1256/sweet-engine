@@ -1,0 +1,12 @@
+[package]
+name = "sweet-engine-core"
+description = "Standalone CPU inference engine for Zenz (GPT-2 / Llama) Japanese kana-kanji conversion models"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+memmap2.workspace = true
+rayon.workspace = true
+serde_json.workspace = true
